@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Pinterest Security RSS Canary Claimed Links</title>
+    <link>https://privacy.akshatspa.online/</link>
+    <description>Authorized security research canary feed</description>
+    <item>
+      <title>RSS fetch canary claimed-domain link</title>
+      <link>https://privacy.akshatspa.online/AkshatSecurityResearchTest/</link>
+      <guid isPermaLink="false">pinterest-rss-security-canary-claimed-20261128</guid>
+      <description>Authorized security research canary item</description>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
