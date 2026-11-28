@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Pinterest Security RSS Canary</title>
+    <link>https://akshatspar.github.io/first/</link>
+    <description>Authorized security research canary feed</description>
+    <item>
+      <title>RSS fetch canary 2026-11-28</title>
+      <link>https://akshatspar.github.io/first/AkshatSecurityResearchTest/</link>
+      <guid isPermaLink="false">pinterest-rss-security-canary-20261128</guid>
+      <description>Authorized security research canary item</description>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
